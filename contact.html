@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Contact Me</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- GOOGLE FONT -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="sstyle.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+    <ul>
+      <li><a href="index.html">🏠 Home</a></li>
+            <li><a href="skills.html">🎨 Skills</a></li>
+            <li><a href="lessongallery.html">📚 Lesson</a></li>
+            <li><a href="contact.html">📞 Contact</a></li>
+    </ul>
+</nav>
+ <h1 class="math-italic">📞 Contact Me</h1>
+<!-- CONTACT SECTION -->
+<section class="container">
+    <h1>💌 @edjenieltolentino</h1>
+    <p>Feel free to message me anytime</p>
+
+    <form id="contactForm">
+        <div class="input-group">
+            <input type="text" id="name" placeholder="Your Name">
+            <input type="email" id="email" placeholder="Your Email">
+        </div>
+
+        <textarea id="message" placeholder="Your Message"></textarea>
+
+        <button type="submit">📨 Send Message</button>
+    </form>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    ©2026 Edjeniell Viray | Portfolio
+</footer>
+
+<!-- JS -->
+<script>
+document.getElementById("contactForm").addEventListener("submit", function(e) {
+    e.preventDefault();
+
+    const name = document.getElementById("name").value.trim();
+    const email = document.getElementById("email").value.trim();
+    const message = document.getElementById("message").value.trim();
+
+    if (name === "" || email === "" || message === "") {
+        alert("⚠️ Please fill out all fields first!");
+    } else {
+        alert("✅ Your message has been sent successfully! 💖");
+        this.reset();
+    }
+});
+</script>
+
+</body>
+</html>
